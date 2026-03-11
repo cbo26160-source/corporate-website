@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orbit Works Inc. | 株式会社オービットワークス</title>
+    <meta name="description" content="バックオフィスの業務設計からDX導入、運用定着までを一貫して支援するシステムコンサルティングファーム。現場起点の仕組みで企業の意思決定を加速させます。">
+    
+    <!-- Google Fonts: Inter for En, Noto Sans JP for Ja -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icon Font -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    <!-- Background Decorators -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-planet-ringed"></i></span>
+                <span class="logo-text">Orbit<span class="logo-text-accent">Works</span></span>
+            </a>
+            <nav class="nav-desktop">
+                <ul class="nav-links">
+                    <li><a href="#philosophy" class="nav-link">Philosophy</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#cases" class="nav-link">Case Studies</a></li>
+                    <li><a href="#company" class="nav-link">Company</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-primary btn-sm ml-6">お問い合わせ <i class="fa-solid fa-arrow-right ml-2"></i></a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobile-toggle" aria-label="Toggle Menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav">
+        <div class="mobile-nav-content">
+            <ul class="mobile-nav-links">
+                <li><a href="#philosophy" class="mobile-nav-link">Philosophy</a></li>
+                <li><a href="#services" class="mobile-nav-link">Services</a></li>
+                <li><a href="#cases" class="mobile-nav-link">Case Studies</a></li>
+                <li><a href="#company" class="mobile-nav-link">Company</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-full mt-8">お問い合わせを始める</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content reveal-up">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span> Next-Gen Backoffice Consulting
+                    </div>
+                    <h1 class="hero-title">
+                        現場が回る仕組みをつくり、<br>
+                        <span class="text-gradient">企業の意思決定を速くする。</span>
+                    </h1>
+                    <p class="hero-description">
+                        株式会社オービットワークスは、経理・人事労務・総務などのバックオフィス領域を対象に、業務設計からDX導入、運用定着までを一貫して支援するコンサルティングファームです。
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#services" class="btn btn-primary btn-lg">
+                            事業内容を見る <i class="fa-solid fa-chevron-right ml-2"></i>
+                        </a>
+                        <a href="#cases" class="btn btn-outline btn-lg">
+                            支援実績
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal-zoom">
+                    <div class="glass-dashboard">
+                        <div class="dashboard-header">
+                            <div class="win-controls"><i></i><i></i><i></i></div>
+                            <div class="dashboard-title">Orbit_Analytics_v2.0</div>
+                        </div>
+                        <div class="dashboard-body">
+                            <div class="dash-row">
+                                <div class="dash-card stat-card shimmer">
+                                    <div class="stat-label">Monthly Close</div>
+                                    <div class="stat-value text-green">4 Days</div>
+                                    <div class="stat-trend"><i class="fa-solid fa-arrow-down"></i> 60% vs last year</div>
+                                </div>
+                                <div class="dash-card stat-card shimmer delay-1">
+                                    <div class="stat-label">Process Automation</div>
+                                    <div class="stat-value text-gradient">85%</div>
+                                    <div class="stat-trend text-green"><i class="fa-solid fa-arrow-up"></i> 12% MoM</div>
+                                </div>
+                            </div>
+                            <div class="dash-card chart-card shimmer delay-2">
+                                <div class="chart-bars">
+                                    <div class="bar-col"><div class="bar" style="height: 30%"></div></div>
+                                    <div class="bar-col"><div class="bar" style="height: 45%"></div></div>
+                                    <div class="bar-col"><div class="bar" style="height: 40%"></div></div>
+                                    <div class="bar-col"><div class="bar" style="height: 60%"></div></div>
+                                    <div class="bar-col"><div class="bar" style="height: 85%"></div></div>
+                                    <div class="bar-col"><div class="bar highlight" style="height: 100%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Philosophy Section -->
+        <section class="section philosophy" id="philosophy">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <h2 class="section-subtitle">PHILOSOPHY</h2>
+                    <h3 class="section-title">Mission, Vision, Value</h3>
+                </div>
+
+                <div class="mv-grid reveal-up delay-1">
+                    <div class="glass-card mv-card">
+                        <div class="card-icon glow-blue"><i class="fa-solid fa-rocket"></i></div>
+                        <h4 class="card-label">MISSION</h4>
+                        <p class="card-heading">現場が回る仕組みをつくり、<br>企業の意思決定を速くする。</p>
+                    </div>
+                    <div class="glass-card mv-card">
+                        <div class="card-icon glow-purple"><i class="fa-solid fa-eye"></i></div>
+                        <h4 class="card-label">VISION</h4>
+                        <p class="card-heading">バックオフィスを、<br>コスト部門から経営の推進力へ。</p>
+                    </div>
+                </div>
+
+                <div class="values-wrapper glass-card reveal-up delay-2 mt-12">
+                    <h4 class="card-label text-center mb-8">VALUES</h4>
+                    <div class="values-grid">
+                        <div class="value-item">
+                            <span class="value-num">01</span>
+                            <p class="value-text">現場起点で設計し、運用に落とし込む</p>
+                        </div>
+                        <div class="value-item">
+                            <span class="value-num">02</span>
+                            <p class="value-text">属人化を排し、再現性ある仕組みにする</p>
+                        </div>
+                        <div class="value-item">
+                            <span class="value-num">03</span>
+                            <p class="value-text">数字とプロセスを可視化し、改善を継続可能にする</p>
+                        </div>
+                        <div class="value-item">
+                            <span class="value-num">04</span>
+                            <p class="value-text">導入で終わらせず、定着まで責任を持つ</p>
+                        </div>
+                        <div class="value-item value-item-full">
+                            <span class="value-num">05</span>
+                            <p class="value-text">誠実に向き合い、リスクは事前に開示する</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Strip -->
+        <div class="scrolling-strip">
+            <div class="strip-content">
+                <span>BUSINESS PROCESS REENGINEERING</span><span class="dot">•</span>
+                <span>DIGITAL TRANSFORMATION</span><span class="dot">•</span>
+                <span>SYSTEM INTEGRATION</span><span class="dot">•</span>
+                <span>BACKOFFICE PMO</span><span class="dot">•</span>
+                <span>DATA MANAGEMENT</span><span class="dot">•</span>
+                <span>BUSINESS PROCESS REENGINEERING</span><span class="dot">•</span>
+                <span>DIGITAL TRANSFORMATION</span><span class="dot">•</span>
+                <span>SYSTEM INTEGRATION</span><span class="dot">•</span>
+                <span>BACKOFFICE PMO</span><span class="dot">•</span>
+                <span>DATA MANAGEMENT</span><span class="dot">•</span>
+            </div>
+        </div>
+
+        <!-- Services Section -->
+        <section class="section services" id="services">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-subtitle">OUR SERVICES</h2>
+                    <h3 class="section-title">バックオフィス体制の構築</h3>
+                    <p class="section-description">企業の成長フェーズに応じた最適なオペレーションを設計します。上場準備、拠点展開、M&A統合局面など、複雑な課題に対応します。</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="glass-card service-card reveal-up">
+                        <div class="service-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                        <h4 class="service-title">業務改革 (BPR)</h4>
+                        <p class="service-desc">現状業務の可視化と標準化を起点に、業務プロセスの再設計、内部統制・証跡設計を行います。月次決算の早期化や、請求・債権債務の最適化を実現。</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> 業務プロセスの可視化・標準化</li>
+                            <li><i class="fa-solid fa-check"></i> 内部統制・監査対応の設計</li>
+                            <li><i class="fa-solid fa-check"></i> 規程・承認フローの再構築</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glass-card service-card reveal-up delay-1 border-glow">
+                        <div class="service-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <h4 class="service-title">DX・ツール導入支援</h4>
+                        <p class="service-desc">会計、ERP、ワークフロー、RPA、BI等の最適なツール選定からPMOまで。分断されたシステムを連携させ、データ・マスタの一元管理を支援。</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> ツール選定・要件定義</li>
+                            <li><i class="fa-solid fa-check"></i> システム導入PMO</li>
+                            <li><i class="fa-solid fa-check"></i> データ連携・レポーティング設計</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glass-card service-card reveal-up delay-2">
+                        <div class="service-icon"><i class="fa-solid fa-users-gear"></i></div>
+                        <h4 class="service-title">運用定着・BPO設計</h4>
+                        <p class="service-desc">システム導入で立ち止まらず、運用ルールの整備やマニュアル化、社内教育を通じて「定着」までコミット。BPOへの移管設計も対応。</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> マニュアル・運用ルール整備</li>
+                            <li><i class="fa-solid fa-check"></i> 担当者教育・内製化支援</li>
+                            <li><i class="fa-solid fa-check"></i> BPO移管・運用モニタリング</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Founder Message -->
+        <section class="section founder-message" id="founder">
+            <div class="container flex-center">
+                <div class="glass-card message-box reveal-scale">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <h3 class="message-headline">ツールを導入するだけでは、<br class="hidden-md">成果には結びつきません。</h3>
+                    <div class="message-body">
+                        <p>バックオフィスの改善は、業務の目的、責任分界点、データの持ち方、運用ルール、教育体制まで整って初めて、継続的な成果として定着します。</p>
+                        <p>当社は、業務設計（BPR）・IT（仕組み）・運用（定着）を分断せずに捉え、企業の成長に合わせた体制を構築します。現場の改善に加え、経営判断に必要な情報が適切なタイミングで揃う状態を実現することを重視しています。</p>
+                    </div>
+                    <div class="message-author">
+                        <div class="author-info">
+                            <span class="author-title">代表取締役</span>
+                            <span class="author-name">佐伯 恒一</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Studies -->
+        <section class="section cases" id="cases">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <h2 class="section-subtitle">CASE STUDIES</h2>
+                    <h3 class="section-title">支援実績</h3>
+                </div>
+
+                <div class="stats-grid reveal-up delay-1">
+                    <div class="stat-box glass-card">
+                        <div class="stat-num counter" data-target="214">0</div>
+                        <div class="stat-label">累計支援社数（〜2025年）</div>
+                    </div>
+                    <div class="stat-box glass-card">
+                        <div class="stat-num"><span class="counter" data-target="72">0</span>%</div>
+                        <div class="stat-label">継続支援率（半年以上）</div>
+                    </div>
+                    <div class="stat-box glass-card">
+                        <div class="stat-num"><span class="counter" data-target="9.5">0</span>ヶ月</div>
+                        <div class="stat-label">平均定着支援期間</div>
+                    </div>
+                </div>
+
+                <div class="case-cards mt-12">
+                    <!-- Case 1 -->
+                    <div class="case-row reveal-right">
+                        <div class="case-meta">
+                            <span class="case-tag">SaaS事業</span>
+                            <span class="case-size"><i class="fa-solid fa-user-group"></i> 120名</span>
+                        </div>
+                        <div class="case-content glass-card">
+                            <h4 class="case-title">上場準備企業における体制整備</h4>
+                            <div class="case-details">
+                                <div class="detail-block">
+                                    <h5>課題</h5>
+                                    <p>月次締めの遅延、証跡管理の散在、監査対応工数の増大</p>
+                                </div>
+                                <div class="detail-block">
+                                    <h5>支援内容</h5>
+                                    <p>業務フロー再設計、権限・証跡設計、請求〜入金プロセスの標準化、運用ルール整備</p>
+                                </div>
+                            </div>
+                            <div class="case-result">
+                                <i class="fa-solid fa-bolt"></i> 月次決算10営業日 → <strong>4営業日</strong>、監査工数を大幅削減
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 2 -->
+                    <div class="case-row reveal-left delay-1">
+                        <div class="case-meta">
+                            <span class="case-tag">製造業</span>
+                            <span class="case-size"><i class="fa-solid fa-user-group"></i> 380名</span>
+                        </div>
+                        <div class="case-content glass-card">
+                            <h4 class="case-title">購買・支払プロセスの標準化</h4>
+                            <div class="case-details">
+                                <div class="detail-block">
+                                    <h5>課題</h5>
+                                    <p>手順が部門ごとに異なり、支払遅延と例外処理が多発</p>
+                                </div>
+                                <div class="detail-block">
+                                    <h5>支援内容</h5>
+                                    <p>購買ルール策定、承認フロー統一、マスタ整備、運用教育</p>
+                                </div>
+                            </div>
+                            <div class="case-result">
+                                <i class="fa-solid fa-bolt"></i> 支払遅延の解消、購買リードタイム<strong>30%短縮</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 3 -->
+                    <div class="case-row reveal-right delay-2">
+                        <div class="case-meta">
+                            <span class="case-tag">多拠点サービス業</span>
+                            <span class="case-size"><i class="fa-solid fa-user-group"></i> 900名</span>
+                        </div>
+                        <div class="case-content glass-card">
+                            <h4 class="case-title">勤怠・給与プロセスの標準化</h4>
+                            <div class="case-details">
+                                <div class="detail-block">
+                                    <h5>課題</h5>
+                                    <p>勤怠関連の問い合わせが多く、差戻し・再計算が常態化</p>
+                                </div>
+                                <div class="detail-block">
+                                    <h5>支援内容</h5>
+                                    <p>申請導線の整理、チェックルールの標準化、FAQ整備、管理者運用設計</p>
+                                </div>
+                            </div>
+                            <div class="case-result">
+                                <i class="fa-solid fa-bolt"></i> 問い合わせ<strong>45%削減</strong>、給与差戻し率の大幅改善
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Information -->
+        <section class="section company" id="company">
+            <div class="container">
+                <div class="company-wrapper glass-card reveal-up">
+                    <div class="company-img">
+                        <!-- Pseudo Visual representation for company -->
+                        <div class="img-placeholder">
+                            <div class="geo-shape shape-1"></div>
+                            <div class="geo-shape shape-2"></div>
+                        </div>
+                    </div>
+                    <div class="company-info">
+                        <h2 class="section-subtitle">COMPANY</h2>
+                        <h3 class="section-title mb-6">会社概要</h3>
+                        
+                        <dl class="company-dl">
+                            <div class="dl-row">
+                                <dt>会社名</dt>
+                                <dd>株式会社オービットワークス（Orbit Works Inc.）</dd>
+                            </div>
+                            <div class="dl-row">
+                                <dt>代表者</dt>
+                                <dd>代表取締役　佐伯 恒一</dd>
+                            </div>
+                            <div class="dl-row">
+                                <dt>設立</dt>
+                                <dd>2017年4月3日</dd>
+                            </div>
+                            <div class="dl-row">
+                                <dt>資本金</dt>
+                                <dd>3,500万円</dd>
+                            </div>
+                            <div class="dl-row">
+                                <dt>従業員数</dt>
+                                <dd>58名（2026年1月時点）</dd>
+                            </div>
+                            <div class="dl-row">
+                                <dt>本社所在地</dt>
+                                <dd>〒105-0004<br>東京都港区新橋2-19-10 新橋マリンビル8F</dd>
+                            </div>
+                            <div class="dl-row">
+                                <dt>拠点</dt>
+                                <dd>大阪オフィス ／ 福岡サテライト</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact" id="contact">
+            <div class="container">
+                <div class="contact-card glass-card reveal-zoom">
+                    <div class="contact-header">
+                        <h2>Ready to Transform<br>Your Operations?</h2>
+                        <p>バックオペレーションに関するお悩み、業務設計やツール導入のご相談など、お気軽にお問い合わせください。</p>
+                    </div>
+                    
+                    <div class="contact-methods">
+                        <a href="tel:036809XXXX" class="contact-item hover-glow">
+                            <div class="icon-circle"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-text">
+                                <span class="label">お電話でのご相談</span>
+                                <span class="value">03-6809-XXXX <small>(代表)</small></span>
+                            </div>
+                        </a>
+                        <a href="mailto:info@orbitworks.example" class="contact-item hover-glow">
+                            <div class="icon-circle"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-text">
+                                <span class="label">メールでのお問い合わせ</span>
+                                <span class="value">info@orbitworks.example <small>(ダミー)</small></span>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="contact-cta mt-10 text-center">
+                        <a href="#" class="btn btn-primary btn-xl glow-effect">無料相談を予約する <i class="fa-solid fa-arrow-right ml-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon"><i class="fa-solid fa-planet-ringed"></i></span>
+                        <span class="logo-text">Orbit<span class="logo-text-accent">Works</span></span>
+                    </a>
+                    <p class="footer-desc">現場起点で設計し、運用に落とし込むコンサルティングファーム。</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="#philosophy">Philosophy</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#cases">Case Studies</a></li>
+                            <li><a href="#company">Company</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Orbit Works Inc. All Rights Reserved. (Dummy Site)</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP for advanced animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
